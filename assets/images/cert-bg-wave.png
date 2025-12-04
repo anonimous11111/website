@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="400" viewBox="0 0 1920 400">
+  <defs>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#9b5bff;stop-opacity:0.3"/>
+      <stop offset="50%" style="stop-color:#ff4fd8;stop-opacity:0.2"/>
+      <stop offset="100%" style="stop-color:#00e4ff;stop-opacity:0.3"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,200 Q480,100 960,200 T1920,200 L1920,400 L0,400 Z" fill="url(#waveGrad)"/>
+  <path d="M0,250 Q480,150 960,250 T1920,250 L1920,400 L0,400 Z" fill="rgba(155,91,255,0.1)"/>
+  <text x="960" y="350" font-family="Arial" font-size="18" fill="rgba(255,255,255,0.3)" text-anchor="middle">cert-bg-wave.png</text>
+</svg>
+

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="500" viewBox="0 0 300 500">
+  <defs>
+    <linearGradient id="ribbonL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff4fd8;stop-opacity:0.9"/>
+      <stop offset="100%" style="stop-color:#9b5bff;stop-opacity:0.5"/>
+    </linearGradient>
+  </defs>
+  <path d="M260,60 Q150,120 180,250 Q210,380 120,450 L90,430 Q180,370 150,250 Q120,130 240,80 Z" fill="url(#ribbonL)"/>
+  <path d="M240,90 Q140,140 170,250 Q200,360 110,420" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+  <text x="150" y="480" font-family="Arial" font-size="12" fill="rgba(255,255,255,0.3)" text-anchor="middle">phone-ribbon-left.png</text>
+</svg>
+

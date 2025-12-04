@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="format-detection" content="telephone=no">
+  <title>CAC - Classic Never Go Out of Style</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <div class="logo-area">
+        <img src="assets/images/logo-cac.png" alt="logo-cac.png" class="logo-icon">
+      </div>
+      
+      <!-- Mobile Menu Toggle -->
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      
+      <nav class="main-nav" id="mainNav">
+        <a href="#hero" data-i18n="nav.home">Home</a>
+        <a href="#products" data-i18n="nav.about">About</a>
+        <a href="#products" data-i18n="nav.financial">Financial</a>
+        <a href="#certificates" data-i18n="nav.license">License</a>
+        <a href="#ecosystem" data-i18n="nav.ecosystem">Ecosystem</a>
+        <a href="#tokenomics" data-i18n="nav.tokenomics">Tokenomics</a>
+        <a href="#team" data-i18n="nav.team">Team</a>
+        <a href="#partner" data-i18n="nav.partner">Partner</a>
+        <a href="#contact" data-i18n="nav.contact">Contact Us</a>
+      </nav>
+      
+      <div class="header-actions">
+        <!-- Language Switcher -->
+        <div class="lang-switcher">
+          <button class="lang-btn" id="langToggle">
+            <img src="assets/images/icon-lang.png" alt="icon-lang.png">
+            <span class="current-lang">EN</span>
+          </button>
+          <div class="lang-dropdown" id="langDropdown">
+            <button class="lang-option" data-lang="en">English</button>
+            <button class="lang-option" data-lang="zh">中文</button>
+            <button class="lang-option" data-lang="ja">日本語</button>
+            <button class="lang-option" data-lang="ko">한국어</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 1: Hero -->
+    <section id="hero" class="hero-section">
+      <div class="hero-bg">
+        <img src="assets/images/hero-bg.png" alt="hero-bg.png" class="hero-main-visual">
+        <!-- CSS动画光效替代图片 -->
+        <div class="hero-glow-animated">
+          <div class="glow-orb glow-orb-1"></div>
+          <div class="glow-orb glow-orb-2"></div>
+          <div class="glow-orb glow-orb-3"></div>
+        </div>
+      </div>
+      <div class="container hero-content">
+        <h1 class="hero-title" data-i18n="hero.title">CLASSIC</h1>
+        <h2 class="hero-subtitle" data-i18n="hero.subtitle">NEVER GO OUT OF STYLE</h2>
+        <p class="hero-desc" data-i18n="hero.desc">Next-generation crypto asset ecosystem with real-world value and sustainable yield. Building the bridge between traditional finance and decentralized innovation.</p>
+        <div class="hero-dots">
+          <span class="dot"></span>
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Real Assets -->
+    <section id="products" class="realassets-section">
+      <div class="container realassets-grid">
+        <div class="realassets-text">
+          <h2 class="section-title" data-i18n="realassets.title">
+            REAL ASSETS, FULL-CHAIN EXECUTION,<br>
+            AUTOMATIC INCOME DISTRIBUTION
+          </h2>
+          <p class="realassets-desc" data-i18n="realassets.desc1">CAC revolutionizes asset management by tokenizing real-world assets on the blockchain. Our proprietary technology ensures seamless execution across multiple chains, maximizing efficiency and minimizing costs.</p>
+          <p class="realassets-desc" data-i18n="realassets.desc2">Through smart contract automation, income generated from underlying assets is distributed automatically to token holders. No intermediaries, no delays—just pure, transparent value flow.</p>
+          <p class="realassets-desc" data-i18n="realassets.desc3">Our platform supports a diverse range of asset classes, from real estate and commodities to intellectual property and revenue streams. Each asset is thoroughly vetted and legally structured for maximum security.</p>
+          <p class="realassets-desc" data-i18n="realassets.desc4">Join thousands of investors who have already discovered the power of blockchain-based asset ownership with CAC.</p>
+        </div>
+        <div class="realassets-visual">
+          <img src="assets/images/realassets-visual.png" alt="realassets-visual.png">
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Learn More CTA -->
+    <section id="learnmore" class="learnmore-section">
+      <div class="container">
+        <div class="learnmore-card">
+          <img src="assets/images/learnmore-bg.png" alt="learnmore-bg.png" class="learnmore-bg">
+          <div class="learnmore-content">
+            <h3 class="learnmore-title" data-i18n="learnmore.title">LEARN MORE</h3>
+            <div class="learnmore-actions">
+              <button class="btn-icon-text" data-i18n="learnmore.docs">Documentation</button>
+              <button class="btn-gradient" data-i18n="learnmore.start">Get Started</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Certificates -->
+    <section id="certificates" class="cert-section">
+      <!-- 证书区背景图片 -->
+      <picture class="cert-bg-image">
+        <source media="(max-width: 768px)" srcset="assets/images/hero-bg-mobile.png">
+        <img src="assets/images/hero-bg-pc.png" alt="cert-bg.png" class="cert-bg-img">
+      </picture>
+      <!-- CSS动画波浪叠加 -->
+      <div class="cert-wave-animated">
+        <div class="wave wave-1"></div>
+        <div class="wave wave-2"></div>
+        <div class="wave wave-3"></div>
+      </div>
+      <div class="container cert-content">
+        <div class="cert-grid">
+          <div class="cert-item">
+            <img src="assets/images/cert-mas.png" alt="cert-mas.png" class="cert-image">
+            <p class="cert-label" data-i18n="cert.mas">CAC ECOLOGY SINGAPORE MAS LICENSE</p>
+          </div>
+          <div class="cert-item">
+            <img src="assets/images/cert-acra.png" alt="cert-acra.png" class="cert-image">
+            <p class="cert-label" data-i18n="cert.acra">CAC DAO FOUNDATION SINGAPORE ACRA LICENSE</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Video Preview -->
+    <section id="video" class="video-section">
+      <div class="container">
+        <div class="video-preview">
+          <img src="assets/images/video-poster.png" alt="video-poster.png" class="video-bg">
+          <a href="https://www.youtube.com/watch?v=gD9e_S1iB8Y" target="_blank" rel="noopener noreferrer" class="play-btn" aria-label="Play Video">
+            <img src="assets/images/icon-play.png" alt="icon-play.png">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Ecosystem Matrix -->
+    <section id="ecosystem" class="ecosystem-section">
+      <div class="ecosystem-grid-bg"></div>
+      <div class="container ecosystem-content">
+        <h2 class="ecosystem-title" data-i18n="ecosystem.title">CAC ECOSYSTEM MATRIX</h2>
+        <div class="ecosystem-cards">
+          <div class="eco-card">
+            <div class="eco-icon">
+              <img src="assets/images/eco-icon-rwa.png" alt="eco-icon-rwa.png">
+            </div>
+            <h3 class="eco-card-title">RWA</h3>
+            <p class="eco-card-desc" data-i18n="ecosystem.rwa">Real World Assets tokenization enabling fractional ownership of physical assets. Invest in real estate, commodities, and more through blockchain technology.</p>
+          </div>
+          <div class="eco-card">
+            <div class="eco-icon">
+              <img src="assets/images/eco-icon-defi.png" alt="eco-icon-defi.png">
+            </div>
+            <h3 class="eco-card-title">DEFI</h3>
+            <p class="eco-card-desc" data-i18n="ecosystem.defi">Decentralized Finance protocols offering lending, borrowing, and yield farming. Maximize your returns with our optimized DeFi strategies.</p>
+          </div>
+          <div class="eco-card">
+            <div class="eco-icon">
+              <img src="assets/images/eco-icon-gamefi.png" alt="eco-icon-gamefi.png">
+            </div>
+            <h3 class="eco-card-title">GAMEFI</h3>
+            <p class="eco-card-desc" data-i18n="ecosystem.gamefi">Play-to-earn gaming ecosystem where entertainment meets earnings. Experience immersive games while building real value.</p>
+          </div>
+          <div class="eco-card">
+            <div class="eco-icon">
+              <img src="assets/images/eco-icon-socialfi.png" alt="eco-icon-socialfi.png">
+            </div>
+            <h3 class="eco-card-title">SOCIALFI</h3>
+            <p class="eco-card-desc" data-i18n="ecosystem.socialfi">Social Finance platform rewarding community engagement. Your social capital becomes real capital in our ecosystem.</p>
+          </div>
+          <div class="eco-card">
+            <div class="eco-icon">
+              <img src="assets/images/eco-icon-nftpay.png" alt="eco-icon-nftpay.png">
+            </div>
+            <h3 class="eco-card-title">NFT / PAY</h3>
+            <p class="eco-card-desc" data-i18n="ecosystem.nftpay">NFT marketplace and payment solutions for the digital economy. Seamless transactions across Web3 applications.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Welcome to CAC + Phone -->
+    <section id="tokenomics" class="welcome-section">
+      <div class="container welcome-content">
+        <div class="welcome-badge" data-i18n="welcome.badge">WELCOME TO CAC</div>
+        
+        <!-- 上下布局：手机在上，文字在下，文字稍微覆盖手机 -->
+        <div class="welcome-layout-vertical">
+          <!-- 上方：手机图片 -->
+          <div class="welcome-phone-area">
+            <div class="phone-visual">
+              <img src="assets/images/phone-app.png" alt="phone-app.png" class="phone-main">
+            </div>
+          </div>
+          
+          <!-- 下方：Token信息（稍微覆盖手机底部） -->
+          <div class="welcome-info-area">
+            <div class="total-supply">21,000,000</div>
+            
+            <!-- 三个分配条 -->
+            <div class="allocation-bars">
+              <div class="allocation-item">
+                <span class="allocation-label" data-i18n="tokenomics.earthPool">Earth Pool</span>
+                <div class="allocation-bar">
+                  <div class="allocation-bar-fill" style="width: 4.76%;"></div>
+                </div>
+                <span class="allocation-value">1 million CAC</span>
+              </div>
+              <div class="allocation-item">
+                <span class="allocation-label" data-i18n="tokenomics.marketCap">Market capitalization contracts</span>
+                <div class="allocation-bar">
+                  <div class="allocation-bar-fill" style="width: 4.76%;"></div>
+                </div>
+                <span class="allocation-value">1 million CAC</span>
+              </div>
+              <div class="allocation-item">
+                <span class="allocation-label" data-i18n="tokenomics.pinksale">Pinksale lock-up</span>
+                <div class="allocation-bar">
+                  <div class="allocation-bar-fill" style="width: 90.48%;"></div>
+                </div>
+                <span class="allocation-value">19 million CAC</span>
+              </div>
+            </div>
+            
+            <!-- RELEASE RULES -->
+            <div class="release-rules">
+              <h4 class="release-title" data-i18n="tokenomics.releaseTitle">RELEASE RULES</h4>
+              <ul class="rules-list">
+                <li data-i18n="tokenomics.rule1">Unlocked daily: 9000 coins</li>
+                <li data-i18n="tokenomics.rule2">Monthly decrease: 3%</li>
+                <li data-i18n="tokenomics.rule3">Slippage: Buy 0%, Sell 5%</li>
+                <li data-i18n="tokenomics.rule4">Deflation to 210,000 coins</li>
+                <li data-i18n="tokenomics.rule5">50% destroyed upon entry</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Core Team -->
+    <section id="team" class="team-section">
+      <div class="container">
+        <h2 class="team-title" data-i18n="team.title">CORE TEAM</h2>
+        <div class="team-grid">
+          <div class="team-card">
+            <div class="team-photo">
+              <img src="assets/images/team-member-01.png" alt="team-member-01.png">
+            </div>
+            <div class="team-info">
+              <h3 class="team-name">ALEX CHEN</h3>
+              <p class="team-role" data-i18n="team.role1">CO-FOUNDER & CEO</p>
+            </div>
+            <p class="team-bio" data-i18n="team.bio1">Former Goldman Sachs executive with 15+ years in fintech. Led multiple successful blockchain ventures. MIT graduate with expertise in quantitative finance and distributed systems architecture.</p>
+          </div>
+          <div class="team-card">
+            <div class="team-photo">
+              <img src="assets/images/team-member-02.png" alt="team-member-02.png">
+            </div>
+            <div class="team-info">
+              <h3 class="team-name">SARAH WILLIAMS</h3>
+              <p class="team-role" data-i18n="team.role2">CO-FOUNDER & CTO</p>
+            </div>
+            <p class="team-bio" data-i18n="team.bio2">Blockchain architect with experience at Ethereum Foundation. Previously built DeFi protocols with $500M+ TVL. Stanford CS PhD specializing in cryptographic protocols and smart contract security.</p>
+          </div>
+          <div class="team-card">
+            <div class="team-photo">
+              <img src="assets/images/team-member-03.png" alt="team-member-03.png">
+            </div>
+            <div class="team-info">
+              <h3 class="team-name">MICHAEL PARK</h3>
+              <p class="team-role" data-i18n="team.role3">CO-FOUNDER & COO</p>
+            </div>
+            <p class="team-bio" data-i18n="team.bio3">Operations expert from traditional finance with crypto native mindset. Managed teams across 3 continents. Harvard MBA with deep understanding of regulatory frameworks and institutional adoption.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 9: Partner -->
+    <section id="partner" class="partner-section">
+      <div class="container">
+        <h2 class="partner-title" data-i18n="partner.title">PARTNER</h2>
+        <div class="partner-image-wrapper">
+          <img src="assets/images/partner.png" alt="partner.png" class="partner-main-image">
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 10: Contact Us -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <h2 class="contact-title" data-i18n="contact.title">CONTACT US</h2>
+        <div class="contact-row">
+          <div class="contact-brand">
+            <img src="assets/images/logo_48.png" alt="logo_48.png">
+            <span>CAC Official</span>
+          </div>
+          <div class="social-icons">
+            <a href="#" class="social-icon" aria-label="Telegram">
+              <img src="assets/images/icon-telegram.png" alt="icon-telegram.png">
+            </a>
+            <a href="#" class="social-icon" aria-label="Twitter">
+              <img src="assets/images/icon-twitter.png" alt="icon-twitter.png">
+            </a>
+            <a href="#" class="social-icon" aria-label="Discord">
+              <img src="assets/images/icon-discord.png" alt="icon-discord.png">
+            </a>
+            <a href="#" class="social-icon" aria-label="Email">
+              <img src="assets/images/icon-email.png" alt="icon-email.png">
+            </a>
+          </div>
+        </div>
+        <div class="subscribe-area">
+          <p class="subscribe-text" data-i18n="contact.subscribeText">Stay updated with the latest news, announcements, and exclusive offers from CAC. Join our community of forward-thinking investors.</p>
+          <form class="subscribe-form">
+            <div class="subscribe-input-group">
+              <input type="email" placeholder="Enter your email" data-i18n-placeholder="contact.emailPlaceholder" class="subscribe-input">
+              <button type="submit" class="btn-signup" data-i18n="contact.signup">Sign up</button>
+            </div>
+            <label class="subscribe-checkbox">
+              <input type="checkbox" required>
+              <span data-i18n="contact.agreeText">Yes, I agree to receive email communications from CAC.</span>
+            </label>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <!-- Footer火箭背景 -->
+    <div class="footer-bg-container">
+      <img src="assets/images/footer_bg.png" alt="footer_bg.png" class="footer-bg-img">
+    </div>
+    <div class="container footer-content">
+      <!-- 导航栏（在social icons上方） -->
+      <nav class="footer-nav">
+        <a href="#home" class="footer-nav-link" data-i18n="footer.nav.home">Home</a>
+        <a href="#" class="footer-nav-link" data-i18n="footer.nav.whitepaper">White Paper</a>
+        <a href="#" class="footer-nav-link" data-i18n="footer.nav.deck">DECK</a>
+        <a href="#" class="footer-nav-link" data-i18n="footer.nav.dapp">DAPP</a>
+        <a href="#team" class="footer-nav-link" data-i18n="footer.nav.team">Team</a>
+      </nav>
+      <p class="footer-slogan" data-i18n="footer.slogan">Building the Future of Decentralized Finance</p>
+      <div class="footer-social">
+        <a href="#" class="social-icon" aria-label="Telegram">
+          <img src="assets/images/icon-telegram.png" alt="icon-telegram.png">
+        </a>
+        <a href="#" class="social-icon" aria-label="Twitter">
+          <img src="assets/images/icon-twitter.png" alt="icon-twitter.png">
+        </a>
+        <a href="#" class="social-icon" aria-label="Discord">
+          <img src="assets/images/icon-discord.png" alt="icon-discord.png">
+        </a>
+        <a href="#" class="social-icon" aria-label="Email">
+          <img src="assets/images/icon-email.png" alt="icon-email.png">
+        </a>
+      </div>
+      <p class="copyright" data-i18n="footer.copyright">© 2024 CAC. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
