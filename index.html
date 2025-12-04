@@ -11,6 +11,12 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
+  <!-- 背景粒子效果 -->
+  <canvas id="particlesCanvas" class="particles-canvas"></canvas>
+  
+  <!-- 鼠标跟随光效 -->
+  <div class="cursor-glow"></div>
+  
   <!-- Header -->
   <header class="header">
     <div class="container header-inner">
@@ -66,6 +72,8 @@
           <div class="glow-orb glow-orb-2"></div>
           <div class="glow-orb glow-orb-3"></div>
         </div>
+        <!-- Hero区域游动粒子 -->
+        <canvas id="heroParticlesCanvas" class="hero-particles-canvas"></canvas>
       </div>
       <div class="container hero-content">
         <h1 class="hero-title" data-i18n="hero.title">CLASSIC</h1>
