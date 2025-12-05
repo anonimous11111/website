@@ -71,6 +71,7 @@
 html {
   scroll-behavior: smooth;
   -webkit-tap-highlight-color: transparent;
+  -webkit-overflow-scrolling: touch; /* iOS平滑滚动 */
 }
 
 body {
@@ -782,8 +783,6 @@ section {
 
 .btn-icon-text:active {
   transform: translateY(0);
-}
-  border: 1px solid var(--color-glass-border);
 }
 
 .btn-icon-text:hover {
@@ -2318,10 +2317,20 @@ section {
   
   .main-nav a {
     font-size: 18px;
-    padding: 18px 0;
+    padding: 20px 0;
+    min-height: 48px; /* 触摸目标至少48px */
     width: 100%;
     text-align: center;
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    -webkit-tap-highlight-color: rgba(155, 91, 255, 0.2);
+  }
+  
+  .main-nav a:active {
+    background: rgba(155, 91, 255, 0.1);
+    transform: scale(0.98);
   }
   
   .main-nav a::after {
@@ -2329,7 +2338,15 @@ section {
   }
   
   .lang-btn {
-    padding: 8px 12px;
+    padding: 10px 14px;
+    min-width: 48px; /* 触摸目标至少48px */
+    min-height: 48px;
+    -webkit-tap-highlight-color: rgba(155, 91, 255, 0.2);
+  }
+  
+  .lang-btn:active {
+    transform: scale(0.95);
+    background: var(--color-glass-hover);
   }
   
   .lang-btn img {
@@ -2341,211 +2358,297 @@ section {
     font-size: 12px;
   }
   
+  .mobile-menu-toggle {
+    min-width: 48px;
+    min-height: 48px;
+    -webkit-tap-highlight-color: rgba(155, 91, 255, 0.2);
+  }
+  
+  .mobile-menu-toggle:active {
+    transform: scale(0.95);
+  }
+  
   /* Hero Mobile */
   .hero-section {
     min-height: auto;
-    padding: calc(var(--header-height) + 40px) 0 60px;
+    padding: calc(var(--header-height) + 30px) 0 50px;
   }
   
   .hero-content {
-    padding: 32px 0;
+    padding: 24px 16px;
   }
   
   .hero-title {
-    font-size: 36px;
-    letter-spacing: 4px;
-    margin-bottom: 12px;
+    font-size: 32px;
+    letter-spacing: 3px;
+    margin-bottom: 16px;
+    line-height: 1.2;
   }
   
   .hero-subtitle {
-    font-size: 16px;
-    letter-spacing: 2px;
-    margin-bottom: 24px;
+    font-size: 14px;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+    line-height: 1.4;
+    padding: 0 16px;
   }
   
   .hero-desc {
-    font-size: 14px;
-    line-height: 1.7;
-    margin-bottom: 32px;
-    padding: 0 8px;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 28px;
+    padding: 0 16px;
+    max-width: 100%;
   }
   
   .hero-dots {
-    gap: 10px;
-    margin-top: 32px;
+    gap: 8px;
+    margin-top: 24px;
   }
   
   .dot {
-    width: 10px;
-    height: 10px;
+    width: 8px;
+    height: 8px;
   }
   
   /* Real Assets Mobile */
+  .realassets-section {
+    padding: 50px 0;
+  }
+  
   .realassets-grid {
     grid-template-columns: 1fr;
-    gap: 40px;
+    gap: 32px;
+    padding: 0 16px;
   }
   
   .realassets-text {
     padding-right: 0;
     order: 1;
+    text-align: center;
   }
   
   .realassets-visual {
     order: 0;
+    margin-bottom: 0;
   }
   
   .realassets-visual img {
-    width: 75%;
-    max-width: 280px;
+    width: 85%;
+    max-width: 300px;
+    margin: 0 auto;
   }
   
   .section-title {
-    font-size: 18px;
+    font-size: 20px;
     text-align: center;
     letter-spacing: 1px;
+    margin-bottom: 24px;
+    line-height: 1.3;
+  }
+  
+  .section-title::after {
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
   }
   
   .realassets-desc {
-    font-size: 14px;
+    font-size: 13px;
     text-align: center;
+    line-height: 1.7;
+    margin-bottom: 16px;
   }
   
   /* Learn More Mobile */
   .learnmore-section {
-    padding: 20px 0 40px; /* 移动端也减少顶部padding */
+    padding: 40px 16px;
   }
   
   .learnmore-card {
     height: auto;
+    min-height: 120px;
   }
   
   .learnmore-content {
     flex-direction: column;
-    padding: 28px 20px;
-    gap: 20px;
+    padding: 24px 16px;
+    gap: 16px;
     text-align: center;
   }
   
   .learnmore-title {
-    font-size: 18px;
+    font-size: 16px;
     letter-spacing: 2px;
+    margin-bottom: 0;
   }
   
   .learnmore-actions {
     flex-direction: column;
     width: 100%;
-    gap: 12px;
+    gap: 10px;
   }
   
   .btn-icon-text,
   .btn-gradient {
     width: 100%;
-    padding: 16px 24px;
+    padding: 16px 20px;
+    font-size: 13px;
+    min-height: 48px; /* 触摸目标至少48px */
+    -webkit-tap-highlight-color: rgba(155, 91, 255, 0.2);
+  }
+  
+  .btn-icon-text:active,
+  .btn-gradient:active {
+    transform: translateY(1px) scale(0.98);
   }
   
   /* Certificate Mobile */
   .cert-section {
-    padding: 60px 0;
+    padding: 50px 0;
   }
   
   .cert-grid {
     flex-direction: column;
-    gap: 40px;
+    gap: 32px;
+    padding: 0 16px;
+  }
+  
+  .cert-item {
+    width: 100%;
+    max-width: 100%;
   }
   
   .cert-image {
-    width: 280px;
-    height: 373px;
-    margin: 0 auto 20px;
+    width: 100%;
+    max-width: 260px;
+    height: auto;
+    aspect-ratio: 210 / 280;
+    margin: 0 auto 16px;
+    object-fit: contain;
   }
   
   .cert-label {
     font-size: 11px;
-    letter-spacing: 1px;
+    letter-spacing: 0.5px;
     line-height: 1.5;
-    padding: 0 16px;
+    padding: 0 20px;
+    text-align: center;
   }
   
   /* Video Mobile */
   .video-section {
-    padding: 40px 0;
+    padding: 40px 16px;
+  }
+  
+  .video-preview {
+    max-width: 100%;
+    border-radius: var(--radius-md);
   }
   
   .play-btn {
     width: 64px;
     height: 64px;
+    min-width: 64px;
+    min-height: 64px;
+    -webkit-tap-highlight-color: rgba(155, 91, 255, 0.2);
+  }
+  
+  .play-btn:active {
+    transform: scale(0.9);
   }
   
   .play-btn img {
-    width: 22px;
-    height: 22px;
+    width: 20px;
+    height: 20px;
   }
   
   /* Ecosystem Mobile */
+  .ecosystem-section {
+    padding: 50px 0;
+  }
+  
   .ecosystem-title {
-    font-size: 22px;
-    letter-spacing: 2px;
-    margin-bottom: 40px;
+    font-size: 20px;
+    letter-spacing: 1.5px;
+    margin-bottom: 32px;
+    padding: 0 16px;
+    line-height: 1.3;
+  }
+  
+  .ecosystem-title::after {
+    width: 60px;
   }
   
   .ecosystem-cards {
     grid-template-columns: 1fr;
     gap: 16px;
+    padding: 0 16px;
   }
   
   .eco-card {
-    padding: 28px 24px;
+    padding: 24px 20px;
     display: flex;
     flex-direction: column;
     align-items: center;
+    text-align: center;
   }
   
   .eco-icon {
-    width: 56px;
-    height: 56px;
-    margin-bottom: 16px;
-  }
-  
-  .eco-card-title {
-    font-size: 18px;
+    width: 50px;
+    height: 50px;
     margin-bottom: 12px;
   }
   
+  .eco-card-title {
+    font-size: 16px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+  }
+  
   .eco-card-desc {
-    font-size: 14px;
+    font-size: 12px;
+    line-height: 1.6;
   }
   
   /* Welcome/Tokenomics Mobile */
+  .welcome-section {
+    padding: 50px 0;
+    margin-top: 0;
+  }
+  
   .welcome-badge {
-    padding: 12px 28px;
-    font-size: 12px;
-    letter-spacing: 2px;
-    margin: 0 auto 0px; /* 继续缩小与手机的间距，几乎紧贴 */
-    width: 192px; /* 移动端手机240px * 0.8 = 192px */
-    max-width: 192px;
+    padding: 10px 24px;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    margin: 0 auto 8px;
+    width: 80%;
+    max-width: 200px;
   }
   
   /* Welcome/Tokenomics Mobile - 上下布局 */
   .welcome-layout-vertical {
-    min-height: 600px;
+    min-height: auto;
+    padding: 0 16px;
   }
   
   .welcome-phone-area {
-    margin-bottom: -160px; /* 移动端增加覆盖距离 */
-    margin-top: 0; /* 减少与按钮的间距 */
+    margin-bottom: -120px;
+    margin-top: 0;
   }
   
   .phone-main {
-    width: 240px;
-    height: 480px;
+    width: 200px;
+    height: 400px;
   }
   
   .welcome-info-area {
-    margin-top: -160px; /* 移动端覆盖距离 */
-    padding-top: 160px;
-    gap: 18px; /* 进一步减少间距，让文字跟着上移 */
+    margin-top: -120px;
+    padding-top: 120px;
+    gap: 16px;
     max-width: 100%;
+    padding-left: 16px;
+    padding-right: 16px;
   }
   
   .subscribe-checkbox {
@@ -2583,28 +2686,51 @@ section {
   }
   
   .footer-content {
-    min-height: auto; /* 移动端根据内容自适应 */
-    padding: 50px 16px 20px; /* 移动端减少顶部padding */
-    margin-top: 0; /* 确保没有额外的上边距 */
+    min-height: auto;
+    padding: 40px 16px 20px;
+    margin-top: 0;
   }
   
   .footer-nav {
-    gap: 24px; /* 移动端导航项间距 */
-    margin-bottom: 32px;
+    gap: 16px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .footer-nav-link {
+    font-size: 12px;
+    padding: 6px 0;
   }
   
   .footer-slogan {
-    font-size: 14px;
-    margin-bottom: 28px;
+    font-size: 13px;
+    margin-bottom: 20px;
+    padding: 0 16px;
+    line-height: 1.5;
   }
   
   .footer-social {
-    gap: 12px;
-    margin-bottom: 28px;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .footer-social .social-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    min-height: 48px;
+  }
+  
+  .footer-social .social-icon img {
+    width: 20px;
+    height: 20px;
   }
   
   .copyright {
-    font-size: 11px;
+    font-size: 10px;
+    padding-top: 16px;
+    margin-top: 0;
   }
   
   
@@ -2613,173 +2739,243 @@ section {
   }
   
   .total-supply {
-    font-size: 42px;
+    font-size: 36px;
     letter-spacing: 2px;
+    margin-bottom: 20px;
+    line-height: 1.2;
   }
   
   .allocation-bars {
-    gap: 16px;
+    gap: 14px;
     max-width: 100%;
+    margin-bottom: 20px;
   }
   
   .allocation-item {
     grid-template-columns: 1fr;
     gap: 8px;
     text-align: center;
+    padding: 0 8px;
   }
   
   .allocation-label {
     text-align: center;
-    font-size: 13px;
+    font-size: 12px;
+    margin-bottom: 4px;
+  }
+  
+  .allocation-bar {
+    height: 8px;
+    margin: 4px 0;
   }
   
   .allocation-value {
     text-align: center;
-    font-size: 12px;
+    font-size: 11px;
+    margin-top: 4px;
   }
   
   .release-rules {
-    padding: 24px 20px;
+    padding: 20px 16px;
     max-width: 100%;
+    margin-top: 0;
   }
   
   .release-title {
-    font-size: 16px;
+    font-size: 14px;
     text-align: center;
-    margin-bottom: 16px;
+    margin-bottom: 12px;
+    letter-spacing: 2px;
+  }
+  
+  .rules-list {
+    text-align: left;
   }
   
   .rules-list li {
-    font-size: 13px;
-    line-height: 1.8;
-    padding-left: 18px;
+    font-size: 12px;
+    line-height: 1.7;
+    padding-left: 16px;
+    margin-bottom: 4px;
   }
   
   /* Team Mobile */
+  .team-section {
+    padding: 50px 0;
+  }
+  
   .team-title {
-    font-size: 24px;
-    letter-spacing: 2px;
-    margin-bottom: 40px;
+    font-size: 20px;
+    letter-spacing: 1.5px;
+    margin-bottom: 32px;
+    padding: 0 16px;
+    line-height: 1.3;
   }
   
   .team-grid {
     grid-template-columns: 1fr;
-    gap: 24px;
-    max-width: 360px;
+    gap: 20px;
+    max-width: 100%;
     margin: 0 auto;
+    padding: 0 16px;
+  }
+  
+  .team-card {
+    max-width: 100%;
   }
   
   .team-name {
-    font-size: 16px;
+    font-size: 15px;
+    letter-spacing: 0.5px;
   }
   
   .team-role {
-    font-size: 11px;
+    font-size: 10px;
   }
   
   .team-bio {
-    padding: 20px;
-    font-size: 13px;
+    padding: 16px;
+    font-size: 12px;
+    line-height: 1.6;
   }
   
   /* Partner Mobile */
+  .partner-section {
+    padding: 50px 0;
+  }
+  
   .partner-title {
-    font-size: 24px;
-    letter-spacing: 2px;
-    margin-bottom: 40px;
+    font-size: 20px;
+    letter-spacing: 1.5px;
+    margin-bottom: 32px;
+    padding: 0 16px;
+    line-height: 1.3;
   }
   
   .partner-image-wrapper {
     max-width: 100%;
-    padding: 0 20px;
+    padding: 0 16px;
+  }
+  
+  .partner-main-image {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
   }
   
   /* Contact Mobile */
   .contact-section {
-    padding: 40px 0 0; /* 移动端移除底部padding，减少与footer的距离 */
+    padding: 50px 16px 0;
   }
   
   .contact-title {
-    font-size: 24px;
-    letter-spacing: 2px;
-    margin-bottom: 24px; /* 减少间距 */
+    font-size: 20px;
+    letter-spacing: 1.5px;
+    margin-bottom: 28px;
+    line-height: 1.3;
   }
   
   .contact-row {
     flex-direction: column;
-    gap: 24px;
-    margin-bottom: 20px; /* 减少底部间距 */
-  }
-  
-  .subscribe-text {
-    margin-bottom: 16px; /* 移动端减少间距 */
-  }
-  
-  .subscribe-form {
-    gap: 6px; /* 移动端进一步压缩 */
-  }
-  
-  .subscribe-area {
-    margin-bottom: 0; /* 移动端移除底部margin，减少与footer的距离 */
+    gap: 20px;
+    margin-bottom: 24px;
+    align-items: center;
   }
   
   .contact-brand {
-    padding: 12px 24px;
+    padding: 10px 20px;
+    font-size: 14px;
   }
   
   .contact-brand img {
-    width: 32px;
-    height: 32px;
+    width: 28px;
+    height: 28px;
   }
   
   .social-icons {
-    gap: 12px;
+    gap: 10px;
+    justify-content: center;
   }
   
   .social-icon {
     width: 48px;
     height: 48px;
+    min-width: 48px;
+    min-height: 48px;
+    -webkit-tap-highlight-color: rgba(155, 91, 255, 0.2);
+  }
+  
+  .social-icon:active {
+    transform: scale(0.9);
   }
   
   .social-icon img {
-    width: 22px;
-    height: 22px;
+    width: 20px;
+    height: 20px;
+  }
+  
+  .subscribe-area {
+    margin-bottom: 0;
+    padding: 0 8px;
   }
   
   .subscribe-text {
-    font-size: 14px;
+    font-size: 13px;
     padding: 0 8px;
-    margin-bottom: 24px;
+    margin-bottom: 20px;
+    line-height: 1.6;
   }
   
   .subscribe-form {
     flex-direction: column;
-    gap: 12px;
+    gap: 10px;
+    width: 100%;
   }
   
   .subscribe-input-group {
     flex-direction: column;
-    padding: 16px;
+    padding: 12px;
     border-radius: var(--radius-lg);
-    gap: 12px;
+    gap: 10px;
+    width: 100%;
   }
   
   .subscribe-input {
-    padding: 16px;
+    padding: 14px 16px;
     text-align: center;
     border-radius: var(--radius-md);
     background: rgba(255, 255, 255, 0.05);
+    font-size: 13px;
+    width: 100%;
+    min-height: 48px; /* 触摸目标至少48px */
+    -webkit-appearance: none;
+    appearance: none;
+    -webkit-tap-highlight-color: rgba(155, 91, 255, 0.2);
+  }
+  
+  .subscribe-input:focus {
+    outline: 2px solid rgba(155, 91, 255, 0.5);
+    outline-offset: 2px;
   }
   
   .btn-signup {
     width: 100%;
-    padding: 16px 24px;
+    padding: 16px 20px;
     border-radius: var(--radius-md);
+    font-size: 13px;
+    min-height: 48px; /* 触摸目标至少48px */
+    -webkit-tap-highlight-color: rgba(155, 91, 255, 0.2);
+  }
+  
+  .btn-signup:active {
+    transform: translateY(1px) scale(0.98);
   }
   
   .subscribe-checkbox {
     max-width: 100%;
-    padding: 0 16px;
+    padding: 0 8px;
+    font-size: 11px;
+    line-height: 1.5;
   }
   
   /* Footer Mobile - 已在上面更新 */
@@ -2833,45 +3029,250 @@ section {
    Responsive - Small Mobile (≤375px)
    ======================================== */
 @media (max-width: 375px) {
+  :root {
+    --section-padding: 40px;
+  }
+  
   .container {
-    padding: 0 16px;
+    padding: 0 12px;
+  }
+  
+  /* Hero Small Mobile */
+  .hero-section {
+    padding: calc(var(--header-height) + 20px) 0 40px;
+  }
+  
+  .hero-content {
+    padding: 20px 12px;
   }
   
   .hero-title {
-    font-size: 30px;
-    letter-spacing: 3px;
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
   }
   
   .hero-subtitle {
-    font-size: 14px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+    padding: 0 12px;
   }
   
+  .hero-desc {
+    font-size: 12px;
+    padding: 0 12px;
+    margin-bottom: 24px;
+  }
+  
+  /* Sections Small Mobile */
   .section-title {
-    font-size: 16px;
+    font-size: 18px;
+    letter-spacing: 1px;
   }
   
   .ecosystem-title,
   .team-title,
   .partner-title,
   .contact-title {
-    font-size: 20px;
+    font-size: 18px;
+    letter-spacing: 1.5px;
+    margin-bottom: 24px;
   }
   
-  .total-supply {
-    font-size: 28px;
+  /* Real Assets Small Mobile */
+  .realassets-section {
+    padding: 40px 0;
   }
   
-  .partner-logo {
-    width: 100px;
-    height: 50px;
+  .realassets-visual img {
+    width: 90%;
+    max-width: 260px;
+  }
+  
+  /* Learn More Small Mobile */
+  .learnmore-section {
+    padding: 40px 12px;
+  }
+  
+  .learnmore-content {
+    padding: 20px 16px;
+  }
+  
+  .learnmore-title {
+    font-size: 16px;
+  }
+  
+  /* Certificate Small Mobile */
+  .cert-section {
+    padding: 40px 0;
+  }
+  
+  .cert-image {
+    max-width: 240px;
+  }
+  
+  /* Ecosystem Small Mobile */
+  .ecosystem-section {
+    padding: 40px 0;
   }
   
   .eco-card {
-    padding: 24px 16px;
+    padding: 20px 16px;
   }
   
-  .tokenomics-card {
-    padding: 24px 16px;
+  .eco-icon {
+    width: 44px;
+    height: 44px;
+  }
+  
+  .eco-card-title {
+    font-size: 15px;
+  }
+  
+  .eco-card-desc {
+    font-size: 11px;
+  }
+  
+  /* Welcome/Tokenomics Small Mobile */
+  .welcome-section {
+    padding: 40px 0;
+  }
+  
+  .welcome-badge {
+    padding: 8px 20px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    width: 75%;
+    max-width: 180px;
+  }
+  
+  .phone-main {
+    width: 180px;
+    height: 360px;
+  }
+  
+  .welcome-phone-area {
+    margin-bottom: -100px;
+  }
+  
+  .welcome-info-area {
+    margin-top: -100px;
+    padding-top: 100px;
+    gap: 14px;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+  
+  .total-supply {
+    font-size: 32px;
+    letter-spacing: 1.5px;
+  }
+  
+  .allocation-bars {
+    gap: 12px;
+  }
+  
+  .allocation-label {
+    font-size: 11px;
+  }
+  
+  .allocation-value {
+    font-size: 10px;
+  }
+  
+  .release-rules {
+    padding: 18px 14px;
+  }
+  
+  .release-title {
+    font-size: 13px;
+    margin-bottom: 10px;
+  }
+  
+  .rules-list li {
+    font-size: 11px;
+    line-height: 1.6;
+    padding-left: 14px;
+  }
+  
+  /* Team Small Mobile */
+  .team-section {
+    padding: 40px 0;
+  }
+  
+  .team-grid {
+    gap: 16px;
+    padding: 0 12px;
+  }
+  
+  .team-bio {
+    padding: 14px;
+    font-size: 11px;
+  }
+  
+  /* Partner Small Mobile */
+  .partner-section {
+    padding: 40px 0;
+  }
+  
+  .partner-image-wrapper {
+    padding: 0 12px;
+  }
+  
+  /* Contact Small Mobile */
+  .contact-section {
+    padding: 40px 12px 0;
+  }
+  
+  .subscribe-text {
+    font-size: 12px;
+    margin-bottom: 16px;
+  }
+  
+  .subscribe-input {
+    padding: 12px 14px;
+    font-size: 12px;
+  }
+  
+  .btn-signup {
+    padding: 14px 18px;
+    font-size: 12px;
+  }
+  
+  .subscribe-checkbox {
+    font-size: 10px;
+    padding: 0 4px;
+  }
+  
+  /* Footer Small Mobile */
+  .footer-content {
+    padding: 32px 12px 16px;
+  }
+  
+  .footer-nav {
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  
+  .footer-nav-link {
+    font-size: 11px;
+  }
+  
+  .footer-slogan {
+    font-size: 12px;
+    margin-bottom: 16px;
+    padding: 0 12px;
+  }
+  
+  .footer-social {
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  
+  .copyright {
+    font-size: 9px;
+    padding-top: 12px;
   }
 }
 
@@ -2924,7 +3325,37 @@ section {
 .stars,
 .nebula,
 .rocket-cube,
-.flame {
+.flame,
+.hero-title,
+.hero-subtitle,
+.section-title,
+.eco-card,
+.team-card,
+.learnmore-card {
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
+  will-change: transform, opacity;
+}
+
+/* 移动端性能优化 */
+@media (max-width: 768px) {
+  .hero-title,
+  .hero-subtitle,
+  .section-title {
+    will-change: transform;
+  }
+  
+  .eco-card,
+  .team-card {
+    will-change: transform;
+  }
+  
+  /* 减少移动端动画复杂度 */
+  .glow-orb {
+    animation-duration: 8s;
+  }
+  
+  .wave {
+    animation-duration: 6s;
+  }
 }
