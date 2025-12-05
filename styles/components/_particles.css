@@ -1,0 +1,18 @@
+/* ========================================
+   Particles Canvas
+   ========================================
+   Description: 粒子画布样式（已在_cursor.css中定义，此文件保留用于扩展）
+   ======================================== */
+
+/* Hero区域游动粒子画布 */
+.hero-particles-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0.8;
+}
+

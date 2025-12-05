@@ -1,0 +1,152 @@
+/* ========================================
+   Responsive - Tablet (≤1024px)
+   ========================================
+   Description: 平板设备响应式样式
+   ======================================== */
+
+@media (max-width: 1024px) {
+  :root {
+    --header-height: 64px;
+    --section-padding: 80px;
+  }
+  
+  .container {
+    padding: 0 20px;
+  }
+  
+  .main-nav {
+    gap: 20px;
+  }
+  
+  .main-nav a {
+    font-size: 13px;
+  }
+  
+  .hero-title {
+    font-size: 52px;
+    letter-spacing: 8px;
+  }
+  
+  .hero-subtitle {
+    font-size: 22px;
+    letter-spacing: 4px;
+  }
+  
+  .section-title {
+    font-size: 24px;
+  }
+  
+  .realassets-grid {
+    gap: 48px;
+  }
+  
+  .ecosystem-cards {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  
+  .eco-card {
+    padding: 28px 16px;
+  }
+  
+  .eco-card-title {
+    font-size: 16px;
+  }
+  
+  .team-grid {
+    gap: 28px;
+  }
+  
+  /* Welcome/Tokenomics Tablet */
+  .welcome-badge {
+    margin: 0 auto 0px;
+    width: 256px;
+    max-width: 256px;
+  }
+  
+  .welcome-phone-area {
+    margin-bottom: -220px;
+    margin-top: 0;
+  }
+  
+  .phone-main {
+    width: 320px;
+    height: 640px;
+  }
+  
+  .welcome-info-area {
+    margin-top: -220px;
+    padding-top: 220px;
+    gap: 20px;
+    max-width: 800px;
+  }
+  
+  .welcome-section {
+    margin-top: -50px;
+  }
+  
+  .realassets-section {
+    padding-bottom: var(--section-padding);
+  }
+  
+  .footer {
+    min-height: 700px;
+  }
+  
+  .footer-content {
+    min-height: 700px;
+    padding: 70px 20px 20px;
+  }
+  
+  .footer-nav {
+    gap: 40px;
+    margin-bottom: 36px;
+  }
+  
+  .footer-slogan {
+    font-size: 16px;
+    margin-bottom: 28px;
+  }
+  
+  .footer-social {
+    gap: 14px;
+    margin-bottom: 28px;
+  }
+  
+  .copyright {
+    font-size: 11px;
+  }
+  
+  .subscribe-area {
+    background: transparent;
+  }
+  
+  .total-supply {
+    font-size: 64px;
+    letter-spacing: 4px;
+  }
+  
+  .allocation-bars {
+    gap: 20px;
+    max-width: 700px;
+  }
+  
+  .allocation-item {
+    grid-template-columns: 180px 1fr 140px;
+    gap: 20px;
+  }
+  
+  .allocation-label {
+    font-size: 14px;
+  }
+  
+  .allocation-value {
+    font-size: 13px;
+  }
+  
+  .release-rules {
+    padding: 32px 28px;
+    max-width: 700px;
+  }
+}
+

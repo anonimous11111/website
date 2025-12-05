@@ -1,0 +1,28 @@
+/* ========================================
+   Team Section
+   ========================================
+   Description: Team区域样式
+   ======================================== */
+
+.team-section {
+  padding: var(--section-padding) 0;
+  margin-bottom: 0;
+  background: linear-gradient(180deg, #0a0028 0%, var(--color-bg-darker) 100%);
+}
+
+.team-title {
+  font-size: 36px;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-align: center;
+  letter-spacing: 4px;
+  margin-bottom: 64px;
+  color: var(--color-text-primary);
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+

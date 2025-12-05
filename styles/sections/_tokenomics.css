@@ -1,0 +1,211 @@
+/* ========================================
+   Tokenomics Section (Welcome)
+   ========================================
+   Description: Tokenomics/Welcome区域样式
+   ======================================== */
+
+.welcome-section {
+  padding: var(--section-padding) 0;
+  background: linear-gradient(180deg, var(--color-bg-darker) 0%, #0a0028 100%);
+  margin-top: -50px;
+  margin-bottom: 0;
+}
+
+.welcome-content {
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  width: 100%;
+}
+
+.welcome-badge {
+  display: block;
+  padding: 14px 36px;
+  background-image: url('assets/images/welcome_bg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: var(--radius-pill);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: var(--color-text-primary);
+  margin: 0 auto 0px;
+  box-shadow: 0 4px 20px rgba(0, 228, 255, 0.3);
+  text-align: center;
+  width: 320px;
+  max-width: 320px;
+}
+
+.welcome-layout-vertical {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.welcome-phone-area {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: -260px;
+  margin-top: 0;
+}
+
+.phone-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.phone-main {
+  width: 400px;
+  height: 800px;
+  object-fit: contain;
+  position: relative;
+  display: block;
+  filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.3));
+}
+
+.welcome-info-area {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: -260px;
+  padding-top: 260px;
+  background: transparent;
+  align-items: center;
+}
+
+.total-supply {
+  font-size: 96px;
+  font-weight: 800;
+  background: linear-gradient(90deg, #00e4ff, #ffffff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: 6px;
+  line-height: 1.2;
+  text-align: center;
+  margin-bottom: 16px;
+  width: 100%;
+  animation: numberGlow 2s ease-in-out infinite alternate;
+  font-variant-numeric: tabular-nums;
+}
+
+.allocation-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 16px;
+  width: 100%;
+  max-width: 800px;
+}
+
+.allocation-item {
+  display: grid;
+  grid-template-columns: 200px 1fr 160px;
+  align-items: center;
+  gap: 24px;
+}
+
+.allocation-label {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.allocation-bar {
+  height: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+}
+
+.allocation-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #9b5bff, #ff4fd8);
+  border-radius: var(--radius-pill);
+  transition: width 1.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  position: relative;
+  overflow: hidden;
+}
+
+.allocation-bar-fill::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.3),
+    transparent
+  );
+  animation: barShine 2s infinite;
+}
+
+.allocation-value {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.release-rules {
+  background: var(--color-glass-bg);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--color-glass-border);
+  border-radius: var(--radius-lg);
+  padding: 36px 40px;
+  box-shadow: var(--shadow-card);
+  width: 100%;
+}
+
+.release-title {
+  font-size: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 24px;
+  color: var(--color-text-primary);
+}
+
+.rules-list {
+  text-align: left;
+}
+
+.rules-list li {
+  font-size: 15px;
+  line-height: 2.2;
+  color: var(--color-text-secondary);
+  padding-left: 24px;
+  position: relative;
+  margin-bottom: 6px;
+}
+
+.rules-list li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: var(--color-primary-cyan);
+  font-size: 16px;
+}
+

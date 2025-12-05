@@ -1,0 +1,39 @@
+/* ========================================
+   Partner Section
+   ========================================
+   Description: Partner区域样式
+   ======================================== */
+
+.partner-section {
+  padding: var(--section-padding) 0;
+  background: var(--color-bg-darker);
+  margin-bottom: 0;
+}
+
+.partner-title {
+  font-size: 36px;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-align: center;
+  letter-spacing: 4px;
+  margin-bottom: 64px;
+  color: var(--color-text-primary);
+}
+
+.partner-image-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.partner-main-image {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+

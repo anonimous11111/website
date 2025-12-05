@@ -5,7 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <meta name="format-detection" content="telephone=no">
   <title>CAC - Classic Never Go Out of Style</title>
-  <link rel="stylesheet" href="styles.css">
+  <!-- 重构后的CSS（已启用模块化结构） -->
+  <link rel="stylesheet" href="styles/main.css">
+  <!-- 原CSS文件（已备份，可删除） -->
+  <!-- <link rel="stylesheet" href="styles.css"> -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -34,8 +37,7 @@
       <nav class="main-nav" id="mainNav">
         <a href="#hero" data-i18n="nav.home">Home</a>
         <a href="#products" data-i18n="nav.about">About</a>
-        <a href="#products" data-i18n="nav.financial">Financial</a>
-        <a href="#certificates" data-i18n="nav.license">License</a>
+        <a href="#certificates" data-i18n="nav.financialLicense">Financial License</a>
         <a href="#ecosystem" data-i18n="nav.ecosystem">Ecosystem</a>
         <a href="#tokenomics" data-i18n="nav.tokenomics">Tokenomics</a>
         <a href="#team" data-i18n="nav.team">Team</a>
@@ -325,10 +327,10 @@
             <span>CAC Official</span>
           </div>
           <div class="social-icons">
-            <a href="#" class="social-icon" aria-label="Telegram">
+            <a href="https://t.me/CAC_CLASSIC" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Telegram">
               <img src="assets/images/icon-telegram.png" alt="icon-telegram.png">
             </a>
-            <a href="#" class="social-icon" aria-label="Twitter">
+            <a href="https://x.com/CAC_Classic" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Twitter">
               <img src="assets/images/icon-twitter.png" alt="icon-twitter.png">
             </a>
             <a href="#" class="social-icon" aria-label="Discord">
@@ -366,17 +368,17 @@
       <!-- 导航栏（在social icons上方） -->
       <nav class="footer-nav">
         <a href="#home" class="footer-nav-link" data-i18n="footer.nav.home">Home</a>
-        <a href="#" class="footer-nav-link" data-i18n="footer.nav.whitepaper">White Paper</a>
-        <a href="#" class="footer-nav-link" data-i18n="footer.nav.deck">DECK</a>
-        <a href="#" class="footer-nav-link" data-i18n="footer.nav.dapp">DAPP</a>
+        <a href="https://blockchain1.gitbook.io/cac_classic/" target="_blank" rel="noopener noreferrer" class="footer-nav-link" data-i18n="footer.nav.whitepaper">White Paper</a>
+        <a href="https://blockchain1.gitbook.io/cac_classic/" target="_blank" rel="noopener noreferrer" class="footer-nav-link" data-i18n="footer.nav.deck">DECK</a>
+        <a href="https://www.cactoken.pro?ref=cac888" target="_blank" rel="noopener noreferrer" class="footer-nav-link" data-i18n="footer.nav.dapp">DAPP</a>
         <a href="#team" class="footer-nav-link" data-i18n="footer.nav.team">Team</a>
       </nav>
       <p class="footer-slogan" data-i18n="footer.slogan">Building the Future of Decentralized Finance</p>
       <div class="footer-social">
-        <a href="#" class="social-icon" aria-label="Telegram">
+        <a href="https://t.me/CAC_CLASSIC" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Telegram">
           <img src="assets/images/icon-telegram.png" alt="icon-telegram.png">
         </a>
-        <a href="#" class="social-icon" aria-label="Twitter">
+        <a href="https://x.com/CAC_Classic" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Twitter">
           <img src="assets/images/icon-twitter.png" alt="icon-twitter.png">
         </a>
         <a href="#" class="social-icon" aria-label="Discord">
@@ -391,6 +393,8 @@
   </footer>
 
   <script src="i18n.js"></script>
-  <script src="main.js"></script>
+  <!-- 使用重构后的模块化JavaScript -->
+  <script type="module" src="js/main.js"></script>
+  <!-- 原JS文件已备份，如有问题可切换回：<script src="main.js"></script> -->
 </body>
 </html>

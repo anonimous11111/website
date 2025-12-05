@@ -1,0 +1,44 @@
+/* ========================================
+   CAC Landing Page - Main Stylesheet
+   ========================================
+   Description: 主样式文件，导入所有模块
+   Usage: 在HTML中引用此文件即可
+   ======================================== */
+
+/* 1. 设计系统变量（必须最先导入） */
+@import url('_variables.css');
+
+/* 2. 重置和基础样式 */
+@import url('_reset.css');
+
+/* 3. 动画定义 */
+@import url('_animations.css');
+
+/* 4. 组件样式 */
+@import url('components/_header.css');
+@import url('components/_buttons.css');
+@import url('components/_cards.css');
+@import url('components/_cursor.css');
+@import url('components/_particles.css');
+
+/* 5. 区域样式 */
+@import url('sections/_hero.css');
+@import url('sections/_realassets.css');
+@import url('sections/_learnmore.css');
+@import url('sections/_certificates.css');
+@import url('sections/_video.css');
+@import url('sections/_ecosystem.css');
+@import url('sections/_tokenomics.css');
+@import url('sections/_team.css');
+@import url('sections/_partner.css');
+@import url('sections/_contact.css');
+@import url('sections/_footer.css');
+
+/* 6. 响应式样式 */
+@import url('responsive/_tablet.css');
+@import url('responsive/_mobile.css');
+@import url('responsive/_small-mobile.css');
+
+/* 7. 性能优化和工具类 */
+@import url('_utilities.css');
+

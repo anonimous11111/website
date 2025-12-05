@@ -8,8 +8,7 @@ const translations = {
     // Navigation
     'nav.home': 'Home',
     'nav.about': 'About',
-    'nav.financial': 'Financial',
-    'nav.license': 'License',
+    'nav.financialLicense': 'Financial License',
     'nav.ecosystem': 'Ecosystem',
     'nav.tokenomics': 'Tokenomics',
     'nav.team': 'Team',
@@ -90,8 +89,7 @@ const translations = {
     // Navigation
     'nav.home': '首页',
     'nav.about': '关于我们',
-    'nav.financial': '金融',
-    'nav.license': '许可证',
+    'nav.financialLicense': '金融许可证',
     'nav.ecosystem': '生态系统',
     'nav.tokenomics': '代币经济',
     'nav.team': '团队',
@@ -172,8 +170,7 @@ const translations = {
     // Navigation
     'nav.home': 'ホーム',
     'nav.about': 'について',
-    'nav.financial': '金融',
-    'nav.license': 'ライセンス',
+    'nav.financialLicense': '金融ライセンス',
     'nav.ecosystem': 'エコシステム',
     'nav.tokenomics': 'トークノミクス',
     'nav.team': 'チーム',
@@ -254,8 +251,7 @@ const translations = {
     // Navigation
     'nav.home': '홈',
     'nav.about': '소개',
-    'nav.financial': '금융',
-    'nav.license': '라이선스',
+    'nav.financialLicense': '금융 라이선스',
     'nav.ecosystem': '생태계',
     'nav.tokenomics': '토크노믹스',
     'nav.team': '팀',

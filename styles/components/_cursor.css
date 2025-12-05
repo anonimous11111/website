@@ -1,0 +1,45 @@
+/* ========================================
+   Cursor Effects
+   ========================================
+   Description: 鼠标跟随光效样式
+   ======================================== */
+
+/* 背景粒子画布 */
+.particles-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.6;
+}
+
+/* 鼠标跟随光效 */
+.cursor-glow {
+  position: fixed;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(155, 91, 255, 0.8), rgba(255, 79, 216, 0.6), transparent);
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  transition: width 0.3s ease, height 0.3s ease, opacity 0.3s ease;
+  mix-blend-mode: screen;
+  box-shadow: 0 0 30px rgba(155, 91, 255, 0.8);
+  opacity: 0;
+}
+
+.cursor-glow.active {
+  opacity: 1;
+}
+
+.cursor-glow.hover {
+  width: 60px;
+  height: 60px;
+  background: radial-gradient(circle, rgba(0, 228, 255, 0.9), rgba(155, 91, 255, 0.7), transparent);
+  box-shadow: 0 0 50px rgba(0, 228, 255, 1);
+}
+

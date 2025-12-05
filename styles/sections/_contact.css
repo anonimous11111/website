@@ -1,0 +1,159 @@
+/* ========================================
+   Contact Section
+   ========================================
+   Description: Contact区域样式
+   ======================================== */
+
+.contact-section {
+  padding: var(--section-padding) 0 0;
+  background: transparent;
+  position: relative;
+  z-index: 1;
+  margin-bottom: 0;
+}
+
+.contact-title {
+  font-size: 36px;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-align: center;
+  letter-spacing: 4px;
+  margin-bottom: 48px;
+  color: var(--color-text-primary);
+}
+
+.contact-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.contact-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 28px;
+  background: var(--color-glass-bg);
+  border: 1px solid var(--color-glass-border);
+  border-radius: var(--radius-md);
+}
+
+.contact-brand img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+.contact-brand span {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.social-icons {
+  display: flex;
+  gap: 16px;
+}
+
+.social-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--color-glass-bg);
+  border: 1px solid var(--color-glass-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition-normal);
+}
+
+.social-icon img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.social-icon:hover {
+  background: var(--color-glass-hover);
+  transform: scale(1.1);
+  box-shadow: var(--shadow-glow);
+}
+
+.subscribe-area {
+  max-width: 600px;
+  margin: 0 auto 20px;
+  text-align: center;
+  padding-bottom: 0;
+}
+
+.subscribe-text {
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--color-text-secondary);
+  margin-bottom: 20px;
+}
+
+.subscribe-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 0;
+}
+
+.subscribe-input-group {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+  max-width: 600px;
+  padding: 8px;
+  background: var(--color-glass-bg);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--color-glass-border);
+  border-radius: var(--radius-pill);
+}
+
+.subscribe-input {
+  flex: 1;
+  padding: 14px 24px;
+  background: transparent;
+  border: none;
+  font-size: 14px;
+  color: var(--color-text-primary);
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.subscribe-input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.subscribe-checkbox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 0;
+  margin-bottom: 0;
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  width: 100%;
+  max-width: 600px;
+  padding: 0;
+}
+
+.subscribe-checkbox input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: var(--color-primary-purple);
+}
+
+.subscribe-checkbox span {
+  user-select: none;
+}
+

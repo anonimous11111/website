@@ -1,0 +1,253 @@
+/* ========================================
+   Responsive - Small Mobile (≤375px)
+   ========================================
+   Description: 小屏移动设备响应式样式
+   ======================================== */
+
+@media (max-width: 375px) {
+  :root {
+    --section-padding: 40px;
+  }
+  
+  .container {
+    padding: 0 12px;
+  }
+  
+  /* Hero Small Mobile */
+  .hero-section {
+    padding: calc(var(--header-height) + 20px) 0 40px;
+  }
+  
+  .hero-content {
+    padding: 20px 12px;
+  }
+  
+  .hero-title {
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+  }
+  
+  .hero-subtitle {
+    font-size: 13px;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+    padding: 0 12px;
+  }
+  
+  .hero-desc {
+    font-size: 12px;
+    padding: 0 12px;
+    margin-bottom: 24px;
+  }
+  
+  /* Sections Small Mobile */
+  .section-title {
+    font-size: 18px;
+    letter-spacing: 1px;
+  }
+  
+  .ecosystem-title,
+  .team-title,
+  .partner-title,
+  .contact-title {
+    font-size: 18px;
+    letter-spacing: 1.5px;
+    margin-bottom: 24px;
+  }
+  
+  /* Real Assets Small Mobile */
+  .realassets-section {
+    padding: 40px 0;
+  }
+  
+  .realassets-visual img {
+    width: 90%;
+    max-width: 260px;
+  }
+  
+  /* Learn More Small Mobile */
+  .learnmore-section {
+    padding: 40px 12px;
+  }
+  
+  .learnmore-content {
+    padding: 20px 16px;
+  }
+  
+  .learnmore-title {
+    font-size: 16px;
+  }
+  
+  /* Certificate Small Mobile */
+  .cert-section {
+    padding: 40px 0;
+  }
+  
+  .cert-image {
+    max-width: 240px;
+  }
+  
+  /* Ecosystem Small Mobile */
+  .ecosystem-section {
+    padding: 40px 0;
+  }
+  
+  .eco-card {
+    padding: 20px 16px;
+  }
+  
+  .eco-icon {
+    width: 44px;
+    height: 44px;
+  }
+  
+  .eco-card-title {
+    font-size: 15px;
+  }
+  
+  .eco-card-desc {
+    font-size: 11px;
+  }
+  
+  /* Welcome/Tokenomics Small Mobile */
+  .welcome-section {
+    padding: 40px 0;
+  }
+  
+  .welcome-badge {
+    padding: 8px 20px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    width: 75%;
+    max-width: 180px;
+  }
+  
+  .phone-main {
+    width: 180px;
+    height: 360px;
+  }
+  
+  .welcome-phone-area {
+    margin-bottom: -100px;
+  }
+  
+  .welcome-info-area {
+    margin-top: -100px;
+    padding-top: 100px;
+    gap: 14px;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+  
+  .total-supply {
+    font-size: 32px;
+    letter-spacing: 1.5px;
+  }
+  
+  .allocation-bars {
+    gap: 12px;
+  }
+  
+  .allocation-label {
+    font-size: 11px;
+  }
+  
+  .allocation-value {
+    font-size: 10px;
+  }
+  
+  .release-rules {
+    padding: 18px 14px;
+  }
+  
+  .release-title {
+    font-size: 13px;
+    margin-bottom: 10px;
+  }
+  
+  .rules-list li {
+    font-size: 11px;
+    line-height: 1.6;
+    padding-left: 14px;
+  }
+  
+  /* Team Small Mobile */
+  .team-section {
+    padding: 40px 0;
+  }
+  
+  .team-grid {
+    gap: 16px;
+    padding: 0 12px;
+  }
+  
+  .team-bio {
+    padding: 14px;
+    font-size: 11px;
+  }
+  
+  /* Partner Small Mobile */
+  .partner-section {
+    padding: 40px 0;
+  }
+  
+  .partner-image-wrapper {
+    padding: 0 12px;
+  }
+  
+  /* Contact Small Mobile */
+  .contact-section {
+    padding: 40px 12px 0;
+  }
+  
+  .subscribe-text {
+    font-size: 12px;
+    margin-bottom: 16px;
+  }
+  
+  .subscribe-input {
+    padding: 12px 14px;
+    font-size: 12px;
+  }
+  
+  .btn-signup {
+    padding: 14px 18px;
+    font-size: 12px;
+  }
+  
+  .subscribe-checkbox {
+    font-size: 10px;
+    padding: 0 4px;
+  }
+  
+  /* Footer Small Mobile */
+  .footer-content {
+    padding: 32px 12px 16px;
+  }
+  
+  .footer-nav {
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  
+  .footer-nav-link {
+    font-size: 11px;
+  }
+  
+  .footer-slogan {
+    font-size: 12px;
+    margin-bottom: 16px;
+    padding: 0 12px;
+  }
+  
+  .footer-social {
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  
+  .copyright {
+    font-size: 9px;
+    padding-top: 12px;
+  }
+}
