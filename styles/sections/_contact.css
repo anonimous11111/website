@@ -4,156 +4,192 @@
    Description: Contact区域样式
    ======================================== */
 
+
 .contact-section {
-  padding: var(--section-padding) 0 0;
-  background: transparent;
-  position: relative;
-  z-index: 1;
-  margin-bottom: 0;
+  padding: var(--section-padding) 0 0 !important;
+  background: linear-gradient(180deg, #0a0028 0%, #120433 100%) !important;
+  position: relative !important;
+  z-index: 1 !important;
+  margin-bottom: 0 !important;
 }
+
+
+.contact-row,
+.contact-brand,
+.social-icons {
+  display: none !important;
+}
+
 
 .contact-title {
-  font-size: 36px;
-  font-weight: 700;
-  text-transform: uppercase;
-  text-align: center;
-  letter-spacing: 4px;
-  margin-bottom: 48px;
-  color: var(--color-text-primary);
+  display: none !important;
 }
 
-.contact-row {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 60px;
-  margin-bottom: 32px;
-  flex-wrap: wrap;
-}
-
-.contact-brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 14px 28px;
-  background: var(--color-glass-bg);
-  border: 1px solid var(--color-glass-border);
-  border-radius: var(--radius-md);
-}
-
-.contact-brand img {
-  width: 36px;
-  height: 36px;
-  object-fit: contain;
-}
-
-.contact-brand span {
-  font-size: 16px;
-  font-weight: 600;
-}
-
-.social-icons {
-  display: flex;
-  gap: 16px;
-}
-
-.social-icon {
-  width: 52px;
-  height: 52px;
-  border-radius: 50%;
-  background: var(--color-glass-bg);
-  border: 1px solid var(--color-glass-border);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: var(--transition-normal);
-}
-
-.social-icon img {
-  width: 24px;
-  height: 24px;
-  object-fit: contain;
-}
-
-.social-icon:hover {
-  background: var(--color-glass-hover);
-  transform: scale(1.1);
-  box-shadow: var(--shadow-glow);
-}
 
 .subscribe-area {
-  max-width: 600px;
-  margin: 0 auto 20px;
-  text-align: center;
-  padding-bottom: 0;
+  max-width: 700px !important;
+  margin: 0 auto 60px auto !important;
+  text-align: center !important;
+  padding-bottom: 0 !important;
 }
+
 
 .subscribe-text {
-  font-size: 15px;
-  line-height: 1.8;
-  color: var(--color-text-secondary);
-  margin-bottom: 20px;
+  font-size: 1.25rem !important;
+  line-height: 1.8 !important;
+  color: #ffffff !important;
+  margin-bottom: 40px !important;
+  font-weight: 500 !important;
+  padding: 0 20px !important;
 }
+
 
 .subscribe-form {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  align-items: center;
-  margin-bottom: 0;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 16px !important;
+  align-items: center !important;
+  margin-bottom: 0 !important;
+  width: 100% !important;
 }
+
 
 .subscribe-input-group {
-  display: flex;
-  gap: 12px;
-  width: 100%;
-  max-width: 600px;
-  padding: 8px;
-  background: var(--color-glass-bg);
-  backdrop-filter: blur(12px);
-  border: 1px solid var(--color-glass-border);
-  border-radius: var(--radius-pill);
+  display: flex !important;
+  gap: 12px !important; 
+  width: 100% !important;
+  max-width: 700px !important;
+  padding: 0 !important;
+  background: transparent !important;
+  backdrop-filter: none !important;
+  border: none !important;
+  border-radius: 0 !important;
 }
+
 
 .subscribe-input {
-  flex: 1;
-  padding: 14px 24px;
-  background: transparent;
-  border: none;
-  font-size: 14px;
-  color: var(--color-text-primary);
-  outline: none;
-  appearance: none;
-  -webkit-appearance: none;
+  flex: 1 !important;
+  padding: 18px 24px !important;
+  background: linear-gradient(90deg, #fdf4ff 0%, #ffffff 100%) !important; 
+  border: none !important;
+  font-size: 1rem !important;
+  color: #333333 !important;
+  outline: none !important;
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  border-radius: 4px !important; 
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05) !important; 
 }
+
 
 .subscribe-input::placeholder {
-  color: var(--color-text-muted);
+  color: #999999 !important;
+  opacity: 1 !important;
 }
+
+
+.btn-signup {
+  background: linear-gradient(90deg, #ff66d9 0%, #00e4ff 100%) !important; 
+  border: none !important;
+  border-radius: 4px !important; 
+  padding: 18px 36px !important;
+  font-size: 1rem !important;
+  font-weight: 600 !important;
+  color: #ffffff !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+  cursor: pointer !important;
+  transition: opacity 0.2s ease, transform 0.2s ease !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-shadow: 0 4px 15px rgba(255, 102, 217, 0.3) !important;
+}
+
+
+.btn-signup:hover {
+  opacity: 0.95 !important;
+  color: #ffffff !important;
+  transform: translateY(-2px) !important;
+}
+
 
 .subscribe-checkbox {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  margin-top: 0;
-  margin-bottom: 0;
-  font-size: 13px;
-  color: var(--color-text-secondary);
-  cursor: pointer;
-  width: 100%;
-  max-width: 600px;
-  padding: 0;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  font-size: 0.9rem !important;
+  color: rgba(255, 255, 255, 0.8) !important;
+  cursor: pointer !important;
+  width: 100% !important;
+  max-width: 700px !important;
+  padding: 0 20px !important;
 }
 
+
 .subscribe-checkbox input[type="checkbox"] {
-  width: 16px;
-  height: 16px;
-  cursor: pointer;
-  accent-color: var(--color-primary-purple);
+  width: 18px !important;
+  height: 18px !important;
+  cursor: pointer !important;
+  accent-color: transparent !important;
+  border: 1px solid #ffffff !important;
+  background: transparent !important;
+  border-radius: 2px !important;
+  appearance: none !important;
+}
+
+
+.subscribe-checkbox input[type="checkbox"]:checked {
+  background: #ffffff !important;
 }
 
 .subscribe-checkbox span {
-  user-select: none;
+  user-select: none !important;
 }
 
+
+@media (max-width: 768px) {
+  .subscribe-input-group {
+    flex-direction: column !important;
+    gap: 12px !important;
+  }
+
+  .subscribe-input {
+    border-radius: 4px !important;
+    padding: 16px 20px !important;
+  }
+
+  .btn-signup {
+    border-radius: 4px !important;
+    padding: 16px 24px !important;
+    width: 100% !important;
+  }
+
+  .subscribe-text {
+    font-size: 1.1rem !important;
+    margin-bottom: 32px !important;
+  }
+
+  .subscribe-checkbox {
+    font-size: 0.85rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .subscribe-text {
+    font-size: 1rem !important;
+    line-height: 1.6 !important;
+  }
+
+  .subscribe-input {
+    padding: 14px 18px !important;
+  }
+
+  .btn-signup {
+    padding: 14px 20px !important;
+    font-size: 0.95rem !important;
+  }
+}

@@ -4,73 +4,197 @@
    Description: Ecosystem区域样式
    ======================================== */
 
+
 .ecosystem-section {
-  padding: var(--section-padding) 0;
-  position: relative;
-  background: var(--color-bg-darker);
-  overflow: hidden;
-  margin-bottom: 0;
-  transform-style: preserve-3d;
+  padding: var(--section-padding, 80px) 0 !important;
+  position: relative !important;
+  background: #000000 !important;
+  overflow: hidden !important;
+  margin-bottom: 0 !important;
+  transform-style: preserve-3d !important;
 }
 
+
 .ecosystem-grid-bg {
-  position: absolute;
-  inset: 0;
-  background-image: 
-    linear-gradient(rgba(0, 200, 255, 0.08) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0, 200, 255, 0.08) 1px, transparent 1px);
-  background-size: 60px 60px;
-  opacity: 0.6;
-  animation: gridMove 20s linear infinite;
+  position: absolute !important;
+  inset: 0 !important;
+  background-image: none !important;
+  background-size: 60px 60px !important;
+  opacity: 0 !important;
+  animation: none !important;
+  will-change: transform !important;
+  transition: transform 0.1s ease-out !important;
 }
+
 
 .ecosystem-content {
-  position: relative;
-  z-index: 1;
-  max-width: var(--content-max-width);
-  margin: 0 auto;
+  position: relative !important;
+  z-index: 1 !important;
+  max-width: var(--content-max-width, 1600px) !important;
+  margin: 0 auto !important;
+  text-align: center !important;
+  padding: 0 20px !important;
 }
+
 
 .ecosystem-title {
-  font-size: 36px;
-  font-weight: 700;
-  text-transform: uppercase;
-  text-align: center;
-  letter-spacing: 4px;
-  margin-bottom: 64px;
-  background: var(--gradient-main);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  position: relative;
-  display: inline-block;
-  width: 100%;
-  animation: titleShimmer 4s ease-in-out infinite;
-  filter: drop-shadow(0 0 15px rgba(155, 91, 255, 0.5));
+  font-size: 36px !important;
+  font-weight: 800 !important;
+  text-transform: uppercase !important;
+  text-align: center !important;
+  letter-spacing: 4px !important;
+  margin-bottom: 64px !important;
+
+  background: linear-gradient(90deg, #ffffff 0%, #f0f8ff 100%) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+  position: relative !important;
+  display: inline-block !important;
+  width: 100% !important;
+  animation: titleShimmer 4s ease-in-out infinite !important;
+  filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.5)) !important; 
 }
+
 
 .ecosystem-title::after {
-  content: '';
-  position: absolute;
-  bottom: -12px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 100px;
-  height: 4px;
-  background: var(--gradient-main);
-  border-radius: 2px;
-  box-shadow: 0 0 15px rgba(155, 91, 255, 0.8);
+  content: '' !important;
+  position: absolute !important;
+  bottom: -12px !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  width: 100px !important;
+  height: 4px !important;
+  background: linear-gradient(90deg, #ffffff 0%, #f0f8ff 100%) !important;
+  border-radius: 2px !important;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.7) !important; 
 }
+
 
 .ecosystem-cards {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 24px;
+  display: grid !important;
+  grid-template-columns: repeat(5, 1fr) !important;
+  gap: 24px !important;
+  max-width: 1400px !important;
+  margin: 0 auto 60px auto !important;
+  padding: 0 20px !important;
+  align-items: stretch !important; 
 }
 
-/* 视差滚动元素 */
-.ecosystem-grid-bg {
-  will-change: transform;
-  transition: transform 0.1s ease-out;
+/* 6. 核心：高亮卡片样式（亮渐变背景） */
+.eco-card {
+  background: linear-gradient(90deg, #b8fff9 0%, #f3dfff 100%) !important; 
+  border-radius: 12px !important;
+  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.15) !important; 
 }
 
+
+.eco-card:hover {
+  transform: translateY(-5px) !important;
+  box-shadow: 0 8px 24px rgba(255, 255, 255, 0.15) !important; 
+}
+
+
+.eco-icon {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  margin-bottom: 20px !important;
+}
+
+.eco-icon img {
+  width: 60px !important;
+  height: 60px !important;
+  object-fit: contain !important;
+  filter: brightness(1.15) !important; 
+}
+
+
+.eco-card-title {
+  color: #ffffff !important; 
+  font-weight: 700 !important;
+  text-shadow: 0 0 5px rgba(0, 0, 0, 0.1) !important; 
+}
+
+.eco-card-desc {
+  color: #f8f8f8 !important; 
+  font-weight: 500 !important;
+}
+
+
+.eco-btn {
+  padding: 14px 40px !important;
+  font-size: 1.5rem !important;
+  font-weight: 700 !important;
+  background: linear-gradient(90deg, #e8f9ff 0%, #fdf4ff 100%) !important; 
+  color: #000000 !important;
+  border: none !important;
+  border-radius: 30px !important;
+  cursor: pointer !important;
+  box-shadow: 0 6px 16px rgba(255, 255, 255, 0.1) !important;
+  transition: transform 0.2s ease !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+  margin: 0 auto !important;
+  display: inline-block !important;
+}
+
+
+.eco-btn:hover {
+  transform: scale(1.05) !important;
+  box-shadow: 0 8px 20px rgba(255, 255, 255, 0.15) !important;
+}
+
+
+@keyframes titleShimmer {
+  0%, 100% {
+    background-position: 0% 50%;
+    filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.5));
+  }
+  50% {
+    background-position: 100% 50%;
+    filter: drop-shadow(0 0 25px rgba(255, 255, 255, 0.7)); 
+  }
+}
+
+@keyframes gridMove {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-60px, -60px, 0);
+  }
+}
+
+
+@media (max-width: 1200px) {
+  .ecosystem-cards {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .ecosystem-cards {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+  .ecosystem-title {
+    font-size: 28px !important;
+    letter-spacing: 2px !important;
+  }
+  .eco-btn {
+    font-size: 1.2rem !important;
+    padding: 12px 30px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .ecosystem-cards {
+    grid-template-columns: 1fr !important;
+  }
+  .ecosystem-title {
+    font-size: 24px !important;
+  }
+  .eco-card {
+    min-height: 280px !important;
+  }
+}

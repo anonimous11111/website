@@ -8,9 +8,9 @@
   padding: 100px 0;
   position: relative;
   overflow: hidden;
+  font-family: "PingFang SC", "Helvetica Neue", Arial, sans-serif !important;
 }
 
-/* 证书区背景图片 */
 .cert-bg-image {
   position: absolute;
   inset: 0;
@@ -24,13 +24,13 @@
   opacity: 0.3;
 }
 
-/* Certificate Wave - CSS Animation */
+
 .cert-wave-animated {
   position: absolute;
   bottom: 0;
   left: 0;
   width: 100%;
-  height: 250px;
+  height: 350px !important; 
   overflow: hidden;
   pointer-events: none;
   z-index: 1;
@@ -46,15 +46,16 @@
   transform-origin: center bottom;
 }
 
+
 .wave-1 {
   background: linear-gradient(90deg, 
     transparent 0%,
-    rgba(155, 91, 255, 0.15) 25%,
-    rgba(255, 79, 216, 0.1) 50%,
-    rgba(0, 228, 255, 0.15) 75%,
+    rgba(155, 91, 255, 0.35) 25%, 
+    rgba(255, 79, 216, 0.3) 50%,  
+    rgba(0, 228, 255, 0.35) 75%, 
     transparent 100%
   );
-  height: 180px;
+  height: 260px !important; 
   animation: waveMove 15s linear infinite;
   clip-path: polygon(
     0% 60%, 5% 55%, 10% 50%, 15% 48%, 20% 50%, 25% 55%, 30% 58%, 35% 55%, 
@@ -62,58 +63,104 @@
     80% 58%, 85% 55%, 90% 50%, 95% 52%, 100% 58%,
     100% 100%, 0% 100%
   );
-  opacity: 0.8;
+  opacity: 0.9 !important; 
 }
+
 
 .wave-2 {
   background: linear-gradient(90deg, 
     transparent 0%,
-    rgba(0, 228, 255, 0.12) 30%,
-    rgba(155, 91, 255, 0.08) 60%,
+    rgba(0, 228, 255, 0.32) 30%, 
+    rgba(155, 91, 255, 0.28) 60%, 
     transparent 100%
   );
-  height: 140px;
+  height: 200px !important; 
   animation: waveMove 12s linear infinite reverse;
   clip-path: polygon(
     0% 70%, 8% 65%, 16% 60%, 24% 62%, 32% 68%, 40% 65%, 48% 58%, 
     56% 62%, 64% 70%, 72% 65%, 80% 58%, 88% 62%, 96% 68%, 100% 65%,
     100% 100%, 0% 100%
   );
-  opacity: 0.6;
+  opacity: 0.7 !important; 
 }
+
 
 .wave-3 {
   background: linear-gradient(90deg, 
     transparent 0%,
-    rgba(255, 79, 216, 0.1) 40%,
-    rgba(155, 91, 255, 0.06) 70%,
+    rgba(255, 79, 216, 0.3) 40%, 
+    rgba(155, 91, 255, 0.26) 70%, 
     transparent 100%
   );
-  height: 100px;
+  height: 160px !important; 
   animation: waveMove 18s linear infinite;
   clip-path: polygon(
     0% 75%, 10% 70%, 20% 72%, 30% 78%, 40% 72%, 50% 68%, 60% 74%, 
     70% 80%, 80% 74%, 90% 70%, 100% 76%,
     100% 100%, 0% 100%
   );
-  opacity: 0.4;
+  opacity: 0.5 !important; 
 }
 
 .cert-content {
   position: relative;
   z-index: 2;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
 .cert-grid {
   display: flex;
   justify-content: center;
-  gap: 80px;
+  align-items: flex-end; 
+  gap: 60px;
   flex-wrap: wrap;
+  padding: 0 20px;
 }
 
-/* 视差滚动元素 */
+.cert-item {
+  flex: 0 1 350px;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+
+.cert-image {
+  width: 100%;
+  max-width: 280px !important;
+  height: auto !important;
+  object-fit: contain !important;
+  display: block !important;
+  margin: 0 auto !important;
+  border-radius: 4px;
+}
+
+
+.cert-label {
+  color: #ffffff !important;
+  font-weight: 800 !important;
+  font-size: 1rem !important;
+  text-align: center !important;
+  letter-spacing: 0.2px !important;
+  line-height: 1.5 !important;
+  margin: 1rem 0 0 0 !important;
+  padding: 0 10px !important;
+  text-transform: none !important;
+}
+
+
 .cert-bg-image {
   will-change: transform;
   transition: transform 0.1s ease-out;
 }
 
+@keyframes waveMove {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
